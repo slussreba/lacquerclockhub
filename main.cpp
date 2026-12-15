@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void balanced_sum() {
-    int left = 1 + 2 + 3;
-    int right = 4 + 2;
-    bool balanced = (left == right);
-    (void)balanced;
-}
-
 void leading_zeros() {
     unsigned int n = 0b000101u;
     int zeros = 0;
@@ -35,12 +28,12 @@ extern "C" void still_boulder();
 extern "C" void clever_meadow();
 
 int main() {
-    balanced_sum();
     leading_zeros();
     integer_power();
     reverse_text();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
+    return misty_compass();
     return misty_compass();
 }
