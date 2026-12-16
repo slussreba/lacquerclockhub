@@ -29,12 +29,6 @@ void balanced_sum() {
     (void)balanced;
 }
 
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 void product_range() {
     int acc = 1;
     for (int i = 1; i <= 5; ++i) acc *= i;
@@ -61,12 +55,12 @@ int main() {
     integer_power();
     reverse_text();
     balanced_sum();
-    max_of_two();
     product_range();
     center_digit();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
+    return misty_compass();
     return misty_compass();
     return misty_compass();
     return misty_compass();
