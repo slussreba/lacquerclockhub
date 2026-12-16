@@ -45,6 +45,18 @@ void center_digit() {
     (void)center;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int misty_compass();
 extern "C" void cobalt_thicket();
 extern "C" void still_boulder();
@@ -57,9 +69,12 @@ int main() {
     balanced_sum();
     product_range();
     center_digit();
+    max_of_two();
+    min_of_two();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
+    return misty_compass();
     return misty_compass();
     return misty_compass();
     return misty_compass();
