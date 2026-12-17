@@ -57,6 +57,24 @@ void min_of_two() {
     (void)m;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int misty_compass();
 extern "C" void cobalt_thicket();
 extern "C" void still_boulder();
@@ -71,9 +89,12 @@ int main() {
     center_digit();
     max_of_two();
     min_of_two();
+    triangular_number();
+    vector_max();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
+    return misty_compass();
     return misty_compass();
     return misty_compass();
     return misty_compass();
