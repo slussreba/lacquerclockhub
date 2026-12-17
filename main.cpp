@@ -22,13 +22,6 @@ void reverse_text() {
     (void)rev;
 }
 
-void balanced_sum() {
-    int left = 1 + 2 + 3;
-    int right = 4 + 2;
-    bool balanced = (left == right);
-    (void)balanced;
-}
-
 void product_range() {
     int acc = 1;
     for (int i = 1; i <= 5; ++i) acc *= i;
@@ -43,12 +36,6 @@ void center_digit() {
     for (int i = 1; i < digits / 2; ++i) n /= 10;
     int center = n % 10;
     (void)center;
-}
-
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
 }
 
 void triangular_number() {
@@ -78,15 +65,14 @@ int main() {
     leading_zeros();
     integer_power();
     reverse_text();
-    balanced_sum();
     product_range();
     center_digit();
-    min_of_two();
     triangular_number();
     vector_max();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
+    return misty_compass();
     return misty_compass();
     return misty_compass();
     return misty_compass();
