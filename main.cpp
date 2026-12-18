@@ -56,6 +56,19 @@ void vector_max() {
     (void)best;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int misty_compass();
 extern "C" void cobalt_thicket();
 extern "C" void still_boulder();
@@ -69,9 +82,12 @@ int main() {
     center_digit();
     triangular_number();
     vector_max();
+    balanced_sum();
+    max_of_two();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
+    return misty_compass();
     return misty_compass();
     return misty_compass();
     return misty_compass();
