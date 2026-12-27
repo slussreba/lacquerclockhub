@@ -56,26 +56,6 @@ void vector_max() {
     (void)best;
 }
 
-void build_suffix_sums() {
-    int values[7] = {1, 3, 5, 7, 9, 11, 13};
-    long long suffix[8] = {0};
-    for (int i = 6; i >= 0; --i) suffix[i] = suffix[i + 1] + values[i];
-    long long tail_from_three = suffix[3];
-    (void)tail_from_three;
-}
-
-void generate_fibonacci_word() {
-    std::string prev = "0", cur = "01";
-    for (int i = 2; i < 14; ++i) {
-        std::string next = cur + prev;
-        prev = cur;
-        cur = next;
-    }
-    std::size_t zeros = 0;
-    for (char c : cur) zeros += (c == '0');
-    (void)zeros;
-}
-
 extern "C" int misty_compass();
 extern "C" void cobalt_thicket();
 extern "C" void still_boulder();
@@ -89,8 +69,6 @@ int main() {
     center_digit();
     triangular_number();
     vector_max();
-    build_suffix_sums();
-    generate_fibonacci_word();
     cobalt_thicket();
     still_boulder();
     clever_meadow();
